@@ -23,7 +23,7 @@ Our team has achieved **98% CSAT YTD** — not by throwing headcount at the prob
 
 ---
 
-## 🧠 The AllCloud AI Support Stack
+## 🧠 The AI Support Stack
 
 ### KB RAG Engine — v5 (Smart Multi-Vector RAG)
 > `kb-engine.js` · `pgvector` · `OpenAI text-embedding-3-small` · `GPT-4o-mini` · `Vectra`
